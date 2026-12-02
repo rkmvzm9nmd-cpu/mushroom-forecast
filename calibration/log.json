@@ -1,261 +1,486 @@
 [
  {
-  "t": "02:29:34",
+  "t": "03:57:00",
   "level": "info",
-  "msg": "massif-central-alps: 3836 target-group background records (all fungi)"
+  "msg": "massif-central-alps: 3837 target-group background records (all fungi)"
  },
  {
-  "t": "02:29:34",
+  "t": "03:57:01",
   "level": "info",
-  "msg": "massif-central-alps boletus: n=105 rule AUC 0.702 fitted (CV) 0.733 -> LEARNED; top: [('rule', 1.191), ('lc_bare', -1.024), ('unmapped_tree', 0.713), ('slope', -0.65), ('satwet', 0.596), ('elev_km', 0.569)]"
+  "msg": "massif-central-alps boletus: n=110 rule AUC 0.701 fitted (CV) 0.727 -> LEARNED; top: [('rule', 1.275), ('lc_bare', -0.968), ('slope', -0.659), ('unmapped_tree', 0.558), ('lc_water', -0.496), ('lc_crop', -0.476)]"
  },
  {
-  "t": "02:29:35",
+  "t": "03:57:01",
   "level": "info",
-  "msg": "massif-central-alps cantharellus: n=43 rule AUC 0.589 fitted (CV) 0.691 -> LEARNED; top: [('lc_crop', -2.169), ('lc_water', -1.784), ('pa_temporary', -1.372), ('ph_sq', 1.172), ('lc_bare', -1.119), ('pl_mid', -1.029)]"
+  "msg": "massif-central-alps cantharellus: n=43 rule AUC 0.589 fitted (CV) 0.706 -> LEARNED; top: [('lc_crop', -2.066), ('lc_water', -1.657), ('ph_sq', 1.272), ('pa_temporary', -1.234), ('lc_bare', -1.229), ('rule', 1.155)]"
  },
  {
-  "t": "02:30:01",
+  "t": "03:57:29",
   "level": "info",
-  "msg": "brasov-fagaras: 1368 target-group background records (all fungi)"
+  "msg": "brasov-fagaras: 1369 target-group background records (all fungi)"
  },
  {
-  "t": "02:30:02",
+  "t": "03:57:30",
   "level": "info",
   "msg": "scotland-south: Scottish woodland survey used for 16.4% of cells, Europe-wide tree map elsewhere"
  },
  {
-  "t": "02:30:39",
+  "t": "03:58:13",
   "level": "info",
-  "msg": "scotland-south: 3987 target-group background records (all fungi)"
+  "msg": "scotland-south: 3981 target-group background records (all fungi)"
  },
  {
-  "t": "02:30:39",
+  "t": "03:58:14",
   "level": "info",
-  "msg": "scotland-south agaricus: n=96 rule AUC 0.594 fitted (CV) 0.601 -> rules kept; top: [('elev_km', -2.877), ('elev_sq', -2.199), ('lc_crop', -1.393), ('ft_mixedbroad', -1.088), ('ph', 0.787), ('pl_changed', -0.736)]"
+  "msg": "scotland-south agaricus: n=96 rule AUC 0.596 fitted (CV) 0.603 -> rules kept; top: [('elev_km', -2.54), ('elev_sq', -1.853), ('lc_crop', -1.308), ('ft_mixedbroad', -1.057), ('ph', 0.841), ('ft_beech', -0.824)]"
  },
  {
-  "t": "02:30:40",
+  "t": "03:58:14",
   "level": "info",
-  "msg": "scotland-south boletus: n=384 rule AUC 0.541 fitted (CV) 0.583 -> rules kept; top: [('elev_km', -3.234), ('elev_sq', -3.012), ('lc_crop', -1.007), ('lc_bare', -0.752), ('pl_changed', -0.507), ('ft_beech', -0.343)]"
+  "msg": "scotland-south boletus: n=386 rule AUC 0.541 fitted (CV) 0.571 -> rules kept; top: [('elev_km', -3.143), ('elev_sq', -2.813), ('lc_crop', -1.242), ('lc_bare', -0.825), ('pl_changed', -0.497), ('ft_beech', -0.361)]"
  },
  {
-  "t": "02:30:40",
+  "t": "03:58:15",
   "level": "info",
-  "msg": "scotland-south cantharellus: n=340 rule AUC 0.504 fitted (CV) 0.569 -> rules kept; top: [('elev_km', -3.597), ('elev_sq', -3.05), ('lc_crop', -0.677), ('ft_otherbroad', -0.497), ('rule', 0.432), ('lc_built', -0.421)]"
+  "msg": "scotland-south cantharellus: n=341 rule AUC 0.502 fitted (CV) 0.562 -> rules kept; top: [('elev_km', -3.304), ('elev_sq', -2.654), ('lc_crop', -0.93), ('lc_built', -0.57), ('ft_otherbroad', -0.493), ('rule', 0.476)]"
  },
  {
-  "t": "02:30:40",
+  "t": "03:58:15",
   "level": "info",
-  "msg": "scotland-south craterellus_tubaeformis: n=96 rule AUC 0.472 fitted (CV) 0.642 -> LEARNED; top: [('elev_sq', -2.825), ('elev_km', -2.591), ('rule', -2.506), ('lc_crop', -0.851), ('ft_otherbroad', -0.552), ('pa_tilled', 0.501)]"
+  "msg": "scotland-south craterellus_tubaeformis: n=97 rule AUC 0.472 fitted (CV) 0.653 -> LEARNED; top: [('elev_sq', -2.499), ('elev_km', -2.367), ('rule', -2.321), ('lc_crop', -1.071), ('ft_otherbroad', -0.528), ('pa_tilled', 0.526)]"
  },
  {
-  "t": "02:30:41",
+  "t": "03:58:16",
   "level": "info",
-  "msg": "scotland-south hydnum: n=277 rule AUC 0.561 fitted (CV) 0.593 -> rules kept; top: [('elev_km', -4.036), ('elev_sq', -3.688), ('lc_crop', -0.933), ('rule', 0.525), ('lc_grass', 0.475), ('pa_tilled', 0.43)]"
+  "msg": "scotland-south hydnum: n=280 rule AUC 0.558 fitted (CV) 0.570 -> rules kept; top: [('elev_km', -3.775), ('elev_sq', -3.361), ('lc_crop', -1.057), ('rule', 0.541), ('pa_tilled', 0.497), ('lc_grass', 0.471)]"
  },
  {
-  "t": "02:30:42",
+  "t": "03:58:16",
   "level": "info",
   "msg": "scotland-highland: Scottish woodland survey used for 21.1% of cells, Europe-wide tree map elsewhere"
  },
  {
-  "t": "02:31:18",
+  "t": "03:58:59",
   "level": "info",
   "msg": "scotland-highland: 5435 target-group background records (all fungi)"
  },
  {
-  "t": "02:31:19",
+  "t": "03:59:00",
   "level": "info",
-  "msg": "scotland-highland psilocybe: n=103 rule AUC 0.686 fitted (CV) 0.691 -> rules kept; top: [('pl_recent', -1.637), ('elev_km', 0.838), ('ft_nativepine', 0.773), ('damp', 0.664), ('ft_mixedbroad', 0.572), ('elev_sq', -0.541)]"
+  "msg": "scotland-highland psilocybe: n=103 rule AUC 0.686 fitted (CV) 0.720 -> LEARNED; top: [('pl_recent', -1.666), ('elev_km', 0.846), ('ft_nativepine', 0.804), ('ft_mixedbroad', 0.729), ('satwet', 0.712), ('lc_crop', 0.664)]"
  },
  {
-  "t": "02:31:19",
+  "t": "03:59:00",
   "level": "info",
-  "msg": "scotland-highland agaricus: n=60 rule AUC 0.618 fitted (CV) 0.536 -> rules kept; top: [('ft_oak', -1.542), ('pl_recent', -0.535), ('satwet', 0.488), ('pl_changed', 0.478), ('lc_built', 0.462), ('ft_birch', -0.441)]"
+  "msg": "scotland-highland agaricus: n=60 rule AUC 0.618 fitted (CV) 0.525 -> rules kept; top: [('ft_oak', -1.652), ('ft_birch', -0.52), ('pl_recent', -0.498), ('pl_changed', 0.495), ('pa_tilled', 0.444), ('lc_built', 0.437)]"
  },
  {
-  "t": "02:31:19",
+  "t": "03:59:00",
   "level": "info",
-  "msg": "scotland-highland boletus: n=980 rule AUC 0.533 fitted (CV) 0.517 -> rules kept; top: [('ft_birch', -0.391), ('pa_temporary', -0.349), ('pl_recent', -0.319), ('elev_km', 0.285), ('ft_mixed', -0.217), ('damp', 0.2)]"
+  "msg": "scotland-highland boletus: n=995 rule AUC 0.535 fitted (CV) 0.535 -> rules kept; top: [('ft_birch', -0.389), ('pa_temporary', -0.345), ('pl_recent', -0.282), ('satwet', 0.274), ('elev_km', 0.259), ('ft_mixed', -0.209)]"
  },
  {
-  "t": "02:31:20",
+  "t": "03:59:01",
   "level": "info",
-  "msg": "scotland-highland cantharellus: n=1024 rule AUC 0.448 fitted (CV) 0.524 -> rules kept; top: [('ft_nativepine', 0.417), ('pl_recent', -0.381), ('rule', -0.361), ('pa_temporary', -0.361), ('elev_sq', 0.273), ('lc_crop', 0.25)]"
+  "msg": "scotland-highland cantharellus: n=1026 rule AUC 0.451 fitted (CV) 0.503 -> rules kept; top: [('ft_nativepine', 0.417), ('pl_recent', -0.344), ('pa_temporary', -0.342), ('rule', -0.342), ('elev_sq', 0.283), ('ft_mixedbroad', -0.219)]"
  },
  {
-  "t": "02:31:20",
+  "t": "03:59:01",
   "level": "info",
-  "msg": "scotland-highland craterellus_tubaeformis: n=254 rule AUC 0.633 fitted (CV) 0.587 -> rules kept; top: [('elev_sq', 0.811), ('pa_temporary', -0.594), ('ft_birch', -0.544), ('rule', 0.418), ('pa_rough', -0.401), ('ph', -0.382)]"
+  "msg": "scotland-highland craterellus_tubaeformis: n=256 rule AUC 0.631 fitted (CV) 0.589 -> rules kept; top: [('elev_sq', 0.837), ('ft_birch', -0.619), ('pa_temporary', -0.567), ('pa_rough', -0.449), ('rule', 0.427), ('ft_mixedbroad', -0.381)]"
  },
  {
-  "t": "02:31:21",
+  "t": "03:59:02",
   "level": "info",
-  "msg": "scotland-highland hydnum: n=467 rule AUC 0.467 fitted (CV) 0.525 -> rules kept; top: [('ft_birch', -0.576), ('pa_temporary', -0.531), ('ph', -0.51), ('ft_mixed', -0.472), ('elev_sq', 0.437), ('pl_recent', -0.276)]"
+  "msg": "scotland-highland hydnum: n=470 rule AUC 0.465 fitted (CV) 0.526 -> rules kept; top: [('ft_birch', -0.592), ('pa_temporary', -0.522), ('ft_mixed', -0.467), ('ph', -0.45), ('elev_sq', 0.403), ('pl_recent', -0.264)]"
  },
  {
-  "t": "02:31:21",
+  "t": "03:59:02",
   "level": "info",
-  "msg": "weather history: 0 cells cached, fetching 58"
+  "msg": "weather history: 0 cells cached, fetching 59"
  },
  {
-  "t": "02:31:47",
+  "t": "03:59:08",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "03:59:34",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "03:59:55",
   "level": "warn",
   "msg": "history HTTP 429: {\"error\":true,\"reason\":\"Minutely API request limit exceeded. Please try again in one minute.\"}; retry in 70s"
  },
  {
-  "t": "02:33:18",
+  "t": "04:01:25",
   "level": "warn",
   "msg": "history ReadTimeout; retry in 20s"
  },
  {
-  "t": "02:34:49",
+  "t": "04:01:49",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:02:13",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:02:54",
   "level": "warn",
   "msg": "history ReadTimeout; retry in 20s"
  },
  {
-  "t": "02:35:30",
+  "t": "04:03:21",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:04:01",
   "level": "warn",
   "msg": "history ReadTimeout; retry in 20s"
  },
  {
-  "t": "02:36:48",
+  "t": "04:04:26",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:05:06",
   "level": "warn",
   "msg": "history ReadTimeout; retry in 20s"
  },
  {
-  "t": "02:37:22",
+  "t": "04:05:31",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:06:11",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:06:42",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:07:06",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:07:46",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:08:21",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:08:47",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:09:27",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:10:24",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:10:51",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:11:31",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:12:00",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:12:40",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:13:03",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:13:29",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:13:55",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:14:35",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:15:05",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:15:45",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:16:15",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:16:56",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:17:23",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:18:03",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:18:26",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:19:06",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:19:30",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:20:10",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:20:31",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:21:11",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:21:34",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:22:15",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:22:38",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:22:59",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:23:40",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:24:06",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"error\":true,\"reason\":\"Something went wrong.\"}; retry in 20s"
+ },
+ {
+  "t": "04:24:46",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:25:17",
+  "level": "warn",
+  "msg": "history JSONDecodeError; retry in 20s"
+ },
+ {
+  "t": "04:25:41",
+  "level": "warn",
+  "msg": "history HTTP 500: {\"reason\":\"Something went wrong.\",\"error\":true}; retry in 20s"
+ },
+ {
+  "t": "04:26:21",
+  "level": "warn",
+  "msg": "history ReadTimeout; retry in 20s"
+ },
+ {
+  "t": "04:26:42",
   "level": "info",
   "msg": "timing FR psilocybe: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:23",
+  "t": "04:26:43",
   "level": "info",
-  "msg": "timing FR agaricus: n=8 rule test AUC None fitted test None params None -> rules kept"
+  "msg": "timing FR agaricus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:24",
+  "t": "04:26:44",
   "level": "info",
-  "msg": "timing FR boletus: n=40 rule test AUC 0.6333333333333333 fitted test None params None -> rules kept"
+  "msg": "timing FR boletus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:26",
+  "t": "04:26:47",
   "level": "info",
-  "msg": "timing FR cantharellus: n=27 rule test AUC 0.466796875 fitted test None params None -> rules kept"
+  "msg": "timing FR cantharellus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:28",
+  "t": "04:26:48",
   "level": "info",
-  "msg": "timing FR craterellus_tubaeformis: n=19 rule test AUC 0.7178819444444444 fitted test None params None -> rules kept"
+  "msg": "timing FR craterellus_tubaeformis: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:29",
+  "t": "04:26:49",
   "level": "info",
-  "msg": "timing FR craterellus_cornucopioides: n=9 rule test AUC 0.7578125 fitted test None params None -> rules kept"
+  "msg": "timing FR craterellus_cornucopioides: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:29",
+  "t": "04:26:50",
   "level": "info",
-  "msg": "timing FR hydnum: n=13 rule test AUC None fitted test None params None -> rules kept"
+  "msg": "timing FR hydnum: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:31",
+  "t": "04:26:52",
   "level": "info",
   "msg": "timing RO psilocybe: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:32",
+  "t": "04:26:53",
   "level": "info",
-  "msg": "timing RO agaricus: n=2 rule test AUC None fitted test None params None -> rules kept"
+  "msg": "timing RO agaricus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:33",
+  "t": "04:26:54",
   "level": "info",
-  "msg": "timing RO boletus: n=13 rule test AUC 0.4921875 fitted test None params None -> rules kept"
+  "msg": "timing RO boletus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:36",
+  "t": "04:26:57",
   "level": "info",
-  "msg": "timing RO cantharellus: n=8 rule test AUC 0.734375 fitted test None params None -> rules kept"
+  "msg": "timing RO cantharellus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:37",
+  "t": "04:26:58",
   "level": "info",
-  "msg": "timing RO craterellus_tubaeformis: n=2 rule test AUC None fitted test None params None -> rules kept"
+  "msg": "timing RO craterellus_tubaeformis: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:38",
+  "t": "04:26:59",
   "level": "info",
-  "msg": "timing RO craterellus_cornucopioides: n=3 rule test AUC None fitted test None params None -> rules kept"
+  "msg": "timing RO craterellus_cornucopioides: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:39",
+  "t": "04:27:00",
   "level": "info",
   "msg": "timing RO hydnum: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:41",
+  "t": "04:27:03",
   "level": "info",
-  "msg": "timing GB-SCT psilocybe: n=6 rule test AUC 0.3611111111111111 fitted test None params None -> rules kept"
+  "msg": "timing GB-SCT psilocybe: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:43",
+  "t": "04:27:05",
   "level": "info",
-  "msg": "timing GB-SCT agaricus: n=34 rule test AUC 0.59625 fitted test None params None -> rules kept"
+  "msg": "timing GB-SCT agaricus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:45",
+  "t": "04:27:06",
   "level": "info",
-  "msg": "timing GB-SCT boletus: n=377 rule test AUC 0.645637713294129 fitted test 0.6159934445194254 params {'lag': [14, 19], 'rain_need': 50, 'temp': [6, 9, 15, 18]} -> rules kept"
+  "msg": "timing GB-SCT boletus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:48",
+  "t": "04:27:09",
   "level": "info",
-  "msg": "timing GB-SCT cantharellus: n=443 rule test AUC 0.5664428164428165 fitted test 0.6214618714618715 params {'lag': [3, 8], 'rain_need': 35, 'temp': [6, 9, 19, 22]} -> LEARNED"
+  "msg": "timing GB-SCT cantharellus: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:50",
+  "t": "04:27:11",
   "level": "info",
-  "msg": "timing GB-SCT craterellus_tubaeformis: n=80 rule test AUC 0.4324 fitted test 0.5 params {'lag': [3, 8], 'rain_need': 20, 'temp': [-4, -1, 13, 16]} -> rules kept"
+  "msg": "timing GB-SCT craterellus_tubaeformis: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:52",
+  "t": "04:27:12",
   "level": "info",
-  "msg": "timing GB-SCT craterellus_cornucopioides: n=7 rule test AUC 0.5868055555555556 fitted test None params None -> rules kept"
+  "msg": "timing GB-SCT craterellus_cornucopioides: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:53",
+  "t": "04:27:14",
   "level": "info",
-  "msg": "timing GB-SCT hydnum: n=179 rule test AUC 0.6350574712643678 fitted test 0.664576802507837 params {'lag': [10, 15], 'rain_need': 10, 'temp': [4, 7, 13, 16]} -> LEARNED"
+  "msg": "timing GB-SCT hydnum: n=0 rule test AUC None fitted test None params None -> rules kept"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "drought check massif-central-alps 2026: Chastanier -416.7 mm (driest rank 1/36), Saint-Agrève -388.1 mm (driest rank 1/36), Pilat (Le Bessat) -335.4 mm (driest rank 1/36), Matheysine (La Mure) -371.2 mm (driest rank 1/36)"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "drought check brasov-fagaras 2026: Brașov -236.1 mm (driest rank 4/36), Viștea / Viștișoara -264.3 mm (driest rank 3/36), Poiana Brașov -157.6 mm (driest rank 3/36), Zărnești -261.3 mm (driest rank 2/36)"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "drought check scotland-south 2026: Edinburgh -34.3 mm (driest rank 18/36), Peebles 122.2 mm (driest rank 27/36), Moffat 350.2 mm (driest rank 31/36), Glentrool 444.6 mm (driest rank 33/36)"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "drought check scotland-highland 2026: Pitlochry 17.8 mm (driest rank 9/36), Aberfeldy 75.6 mm (driest rank 18/36), Aviemore 23.3 mm (driest rank 12/36), Braemar 64.8 mm (driest rank 15/36)"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "climate: 0 requests; written to calibration/climate.json"
  },
  {
-  "t": "02:37:55",
+  "t": "04:27:16",
   "level": "info",
   "msg": "calibration written"
  }
